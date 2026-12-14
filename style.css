@@ -95,3 +95,9 @@ body{overflow-x:clip}
   .paktrain{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center}
   .paktrain h3{margin-top:0}
 }
+.resources{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:18px;font-size:15px}
+.resources a{text-decoration:underline;text-underline-offset:4px}
+.doc .text{overflow-wrap:anywhere}
+.doc .text>:first-child{margin-top:0}
+.doc .text h3{font-size:20px;line-height:1.35}
+@media(max-width:520px){.intro.wrap{align-items:flex-start;gap:10px}.intro.wrap img{width:58px;height:58px}.intro.wrap h1{font-size:34px}}

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Help and support — GoalPulse — Precise Mold Tech</title>
+<link rel="icon" href="../assets/favicon.svg">
+<link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="../pakrail/page.css">
+</head>
+<body id="top">
+<header class="wrap">
+<a class="brand" href="../index.html#top"><img src="../assets/logo.svg" width="42" height="42" alt="">Precise Mold Tech</a>
+<nav id="nav"><a href="../index.html#top">Home</a><a href="../index.html#services">Services</a><a href="../index.html#work">Work</a><a href="../index.html#about">About</a></nav>
+<a class="btn" href="../index.html#contact">Let’s talk <i data-icon="arrow-up-right"></i></a>
+<button aria-label="Toggle navigation" aria-controls="nav" aria-expanded="false"><i data-icon="menu"></i></button>
+</header>
+<main>
+<div class="intro wrap">
+<div><div class="label">GoalPulse</div><h1>Help and <em>support.</em></h1></div>
+<img src="../assets/football.png" alt="" width="150" height="150">
+</div>
+<section class="doc"><div class="wrap">
+<div role="navigation" class="pages" aria-label="GoalPulse pages"><a href="index.html" aria-current="page">Help and support</a><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of use</a></div>
+<div class="text">
+<h2>Where can I find a match?</h2><p>Open Matches and check the fixture date. Select a match to see its timeline and available lineups. Lineups may only appear close to kickoff.</p>
+<h2>Why has the score stopped updating?</h2><p>Check your connection and reopen the match. If the score still looks wrong, send us the teams, competition, match date and minute of play.</p>
+<h2>Why am I missing alerts?</h2><p>Check that your phone allows notifications from GoalPulse. Review any Focus or Do Not Disturb settings that might silence alerts.</p>
+<h2>Contact support</h2><p>Email <a href="mailto:haris.arshad.2010@gmail.com">haris.arshad.2010@gmail.com</a> with your phone model, app version and what happened. For account requests, see the <a href="privacy.html">privacy policy</a>.</p>
+</div>
+</div></section>
+</main>
+<footer class="wrap">© 2026 Precise Mold Tech<a href="#top">Back to top ↑</a></footer>
+<script>
+const button=document.querySelector('button'),nav=document.querySelector('nav');
+function toggle(open){button.setAttribute('aria-expanded',open);nav.classList.toggle('open',open);button.firstChild.dataset.icon=open?'x':'menu'}
+button.onclick=()=>toggle(!nav.classList.contains('open'))
+document.addEventListener('click',e=>{if(!button.contains(e.target))toggle(false)})
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){toggle(false);button.focus()}})
+</script>
+</body></html>

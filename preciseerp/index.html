@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Help and support — PreciseERP — Precise Mold Tech</title>
+<link rel="icon" href="../assets/favicon.svg">
+<link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="../pakrail/page.css">
+</head>
+<body id="top">
+<header class="wrap">
+<a class="brand" href="../index.html#top"><img src="../assets/logo.svg" width="42" height="42" alt="">Precise Mold Tech</a>
+<nav id="nav"><a href="../index.html#top">Home</a><a href="../index.html#services">Services</a><a href="../index.html#work">Work</a><a href="../index.html#about">About</a></nav>
+<a class="btn" href="../index.html#contact">Let’s talk <i data-icon="arrow-up-right"></i></a>
+<button aria-label="Toggle navigation" aria-controls="nav" aria-expanded="false"><i data-icon="menu"></i></button>
+</header>
+<main>
+<div class="intro wrap">
+<div><div class="label">PreciseERP</div><h1>Help and <em>support.</em></h1></div>
+<img src="../assets/logo.svg" alt="" width="150" height="150">
+</div>
+<section class="doc"><div class="wrap">
+<div role="navigation" class="pages" aria-label="PreciseERP pages"><a href="index.html" aria-current="page">Help and support</a><a href="privacy.html">Privacy overview</a></div>
+<div class="text">
+<h2>I can’t access my workspace</h2><p>Check that you are using the email address associated with your workspace. Ask your workspace administrator to check your invitation and role if you cannot open a module.</p>
+<h2>A report is missing transactions</h2><p>Check the selected workspace, reporting period and filters. Include the report name and a sample document number in your support request.</p>
+<h2>How do I report an issue?</h2><p>Open a support ticket in PreciseERP or email <a href="mailto:hello@precisemoldtech.com">hello@precisemoldtech.com</a>. Include your workspace code, the screen you were using, and what you expected to happen. Hide confidential figures and personal details in screenshots.</p>
+<h2>How can I follow up?</h2><p>Use the SUP- reference from your confirmation email so the team can find the original ticket.</p>
+</div>
+</div></section>
+</main>
+<footer class="wrap">© 2026 Precise Mold Tech<a href="#top">Back to top ↑</a></footer>
+<script>
+const button=document.querySelector('button'),nav=document.querySelector('nav');
+function toggle(open){button.setAttribute('aria-expanded',open);nav.classList.toggle('open',open);button.firstChild.dataset.icon=open?'x':'menu'}
+button.onclick=()=>toggle(!nav.classList.contains('open'))
+document.addEventListener('click',e=>{if(!button.contains(e.target))toggle(false)})
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){toggle(false);button.focus()}})
+</script>
+</body></html>

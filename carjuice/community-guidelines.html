@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Community guidelines — CarJuice — Precise Mold Tech</title>
+<link rel="icon" href="../assets/favicon.svg">
+<link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="../pakrail/page.css">
+</head>
+<body id="top">
+<header class="wrap">
+<a class="brand" href="../index.html#top"><img src="../assets/logo.svg" width="42" height="42" alt="">Precise Mold Tech</a>
+<nav id="nav"><a href="../index.html#top">Home</a><a href="../index.html#services">Services</a><a href="../index.html#work">Work</a><a href="../index.html#about">About</a></nav>
+<a class="btn" href="../index.html#contact">Let’s talk <i data-icon="arrow-up-right"></i></a>
+<button aria-label="Toggle navigation" aria-controls="nav" aria-expanded="false"><i data-icon="menu"></i></button>
+</header>
+<main>
+<div class="intro wrap">
+<div><div class="label">CarJuice</div><h1>Community <em>guidelines.</em></h1></div>
+<img src="../assets/carjuice.png" alt="" width="150" height="150">
+</div>
+<section class="doc"><div class="wrap">
+<div role="navigation" class="pages" aria-label="CarJuice pages"><a href="index.html">Help and support</a><a href="privacy.html">Privacy policy</a><a href="delete-account.html">Delete account</a><a href="terms.html">Terms of use</a><a href="community-guidelines.html" aria-current="page">Community guidelines</a></div>
+<div class="text">
+<p class="tagline">
+            CarJuice works because drivers share honest, useful information. These rules keep it
+            that way.
+          </p>
+          <h2>Share what helps other drivers</h2>
+          <ul>
+            <li>Rate and review chargers you have actually used.</li>
+            <li>Report a station&apos;s status only when you are there and can see it.</li>
+            <li>Report prices as they were shown to you, with the currency.</li>
+            <li>Submit only charging locations you own or have permission to share.</li>
+          </ul>
+          <h2>Not allowed</h2>
+          <ul>
+            <li>Harassment, threats, hate speech or bullying</li>
+            <li>Sexual, violent or otherwise objectionable content</li>
+            <li>Spam, advertising or content unrelated to EV charging</li>
+            <li>Impersonating another person, company or charging network</li>
+            <li>Deliberately false reviews, status reports or prices</li>
+            <li>Sharing someone else&apos;s personal information</li>
+          </ul>
+          <p>
+            CarJuice has <strong>zero tolerance</strong> for objectionable content and abusive
+            users.
+          </p>
+          <h2>How we enforce these rules</h2>
+          <ul>
+            <li>Messages and review comments are checked by a content filter before they post.</li>
+            <li>
+              Anyone can <strong>Report</strong> a message, review or user, and 
+              <strong>Block</strong> a user so they can no longer contact them.
+            </li>
+            <li>We review every report within 24 hours.</li>
+            <li>
+              Content that breaks these rules is removed, and the account behind it is suspended or
+              permanently banned.
+            </li>
+          </ul>
+          <h2>Report a problem</h2>
+          <p>
+            Use the Report button in the app, or email 
+            <a href="mailto:pmtdevssol@gmail.com">pmtdevssol@gmail.com</a>. These guidelines are
+            part of our <a href="terms.html">Terms of Use</a>.
+          </p>
+</div>
+</div></section>
+</main>
+<footer class="wrap">© 2026 Precise Mold Tech<a href="#top">Back to top ↑</a></footer>
+<script>
+const button=document.querySelector('button'),nav=document.querySelector('nav');
+function toggle(open){button.setAttribute('aria-expanded',open);nav.classList.toggle('open',open);button.firstChild.dataset.icon=open?'x':'menu'}
+button.onclick=()=>toggle(!nav.classList.contains('open'))
+document.addEventListener('click',e=>{if(!button.contains(e.target))toggle(false)})
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){toggle(false);button.focus()}})
+</script>
+</body></html>

@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Help and support — Cricket Live — Precise Mold Tech</title>
+<link rel="icon" href="../assets/favicon.svg">
+<link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="../pakrail/page.css">
+</head>
+<body id="top">
+<header class="wrap">
+<a class="brand" href="../index.html#top"><img src="../assets/logo.svg" width="42" height="42" alt="">Precise Mold Tech</a>
+<nav id="nav"><a href="../index.html#top">Home</a><a href="../index.html#services">Services</a><a href="../index.html#work">Work</a><a href="../index.html#about">About</a></nav>
+<a class="btn" href="../index.html#contact">Let’s talk <i data-icon="arrow-up-right"></i></a>
+<button aria-label="Toggle navigation" aria-controls="nav" aria-expanded="false"><i data-icon="menu"></i></button>
+</header>
+<main>
+<div class="intro wrap">
+<div><div class="label">Cricket Live</div><h1>Help and <em>support.</em></h1></div>
+<img src="../assets/cricket.png" alt="" width="150" height="150">
+</div>
+<section class="doc"><div class="wrap">
+<div role="navigation" class="pages" aria-label="Cricket Live pages"><a href="index.html" aria-current="page">Help and support</a><a href="privacy.html">Privacy policy</a><a href="data-deletion.html">Data deletion</a><a href="terms.html">Terms of use</a></div>
+<div class="text">
+<p>
+        Need help with Cricket Live? We&rsquo;re a small team and read every message. Email us and
+        we&rsquo;ll get back to you as soon as we can, usually within a few business days.
+      </p>
+      <h2>Contact</h2>
+      <p>
+        <a href="mailto:support@cricketlive.org">support@cricketlive.org</a>
+      </p>
+      <p>
+        When reporting a problem, it helps to include your device model, operating system version,
+        the app version, and a short description of what went wrong.
+      </p>
+      <h2>Frequently asked questions</h2>
+      <h3>How do I turn notifications on or off?</h3>
+      <p>
+        Follow a team, player, or match in the app to receive alerts, and unfollow to stop them. You
+        can also manage notification permissions in your device settings at any time.
+      </p>
+      <h3>Why is a score delayed or missing?</h3>
+      <p>
+        Scores and statistics come from third-party data providers and can occasionally be delayed
+        or incomplete. They usually catch up within a short time.
+      </p>
+      <h3>How do I delete my data?</h3>
+      <p>
+        See our <a href="data-deletion.html">Data Deletion</a> page for how to remove the
+        information associated with your device.
+      </p>
+      <h2>Legal</h2>
+      <p>
+        Read our <a href="privacy.html">Privacy Policy</a> and 
+        <a href="terms.html">Terms of Service</a>.
+      </p>
+</div>
+</div></section>
+</main>
+<footer class="wrap">© 2026 Precise Mold Tech<a href="#top">Back to top ↑</a></footer>
+<script>
+const button=document.querySelector('button'),nav=document.querySelector('nav');
+function toggle(open){button.setAttribute('aria-expanded',open);nav.classList.toggle('open',open);button.firstChild.dataset.icon=open?'x':'menu'}
+button.onclick=()=>toggle(!nav.classList.contains('open'))
+document.addEventListener('click',e=>{if(!button.contains(e.target))toggle(false)})
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){toggle(false);button.focus()}})
+</script>
+</body></html>

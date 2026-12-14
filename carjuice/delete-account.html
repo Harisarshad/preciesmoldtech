@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Delete account — CarJuice — Precise Mold Tech</title>
+<link rel="icon" href="../assets/favicon.svg">
+<link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="../pakrail/page.css">
+</head>
+<body id="top">
+<header class="wrap">
+<a class="brand" href="../index.html#top"><img src="../assets/logo.svg" width="42" height="42" alt="">Precise Mold Tech</a>
+<nav id="nav"><a href="../index.html#top">Home</a><a href="../index.html#services">Services</a><a href="../index.html#work">Work</a><a href="../index.html#about">About</a></nav>
+<a class="btn" href="../index.html#contact">Let’s talk <i data-icon="arrow-up-right"></i></a>
+<button aria-label="Toggle navigation" aria-controls="nav" aria-expanded="false"><i data-icon="menu"></i></button>
+</header>
+<main>
+<div class="intro wrap">
+<div><div class="label">CarJuice</div><h1>Delete <em>account.</em></h1></div>
+<img src="../assets/carjuice.png" alt="" width="150" height="150">
+</div>
+<section class="doc"><div class="wrap">
+<div role="navigation" class="pages" aria-label="CarJuice pages"><a href="index.html">Help and support</a><a href="privacy.html">Privacy policy</a><a href="delete-account.html" aria-current="page">Delete account</a><a href="terms.html">Terms of use</a><a href="community-guidelines.html">Community guidelines</a></div>
+<div class="text">
+<p class="tagline">Permanently remove your account and the data linked to it.</p>
+          <h2>In the app (fastest)</h2>
+          <ol>
+            <li>Open CarJuice and sign in.</li>
+            <li>
+              Go to the <strong>Account</strong> tab.
+            </li>
+            <li>
+              Scroll to the bottom and tap <strong>Delete account</strong>, then confirm.
+            </li>
+          </ol>
+          <p>Your account is deleted immediately.</p>
+          <h2>Without the app</h2>
+          <p>
+            Email <a href="mailto:pmtdevssol@gmail.com?subject=Delete%20my%20CarJuice%20account">pmtdevssol@gmail.com</a> 
+            from the address you signed up with, with the subject &quot;Delete my CarJuice
+            account&quot;. We confirm the request came from the account owner and complete the
+            deletion within 7 days.
+          </p>
+          <h2>What is deleted</h2>
+          <ul>
+            <li>Your account, email address and password</li>
+            <li>Station reviews, review photos, status reports and pricing reports</li>
+            <li>Charging-location submissions and the photos and documents attached to them</li>
+            <li>Favorites, charge history and charging sessions</li>
+            <li>Connections, messages, blocks and reports you made</li>
+            <li>Push notification tokens</li>
+          </ul>
+          <p>
+            Charging locations that were approved from your submissions stay listed so other
+            drivers can still find them, but they are no longer linked to you. Cars saved in the
+            app&apos;s garage live only on your phone; uninstalling the app removes them.
+          </p>
+          <p>
+            Deletion can&apos;t be undone. See our <a href="privacy.html">Privacy Policy</a> for
+            more about the data CarJuice keeps.
+          </p>
+</div>
+</div></section>
+</main>
+<footer class="wrap">© 2026 Precise Mold Tech<a href="#top">Back to top ↑</a></footer>
+<script>
+const button=document.querySelector('button'),nav=document.querySelector('nav');
+function toggle(open){button.setAttribute('aria-expanded',open);nav.classList.toggle('open',open);button.firstChild.dataset.icon=open?'x':'menu'}
+button.onclick=()=>toggle(!nav.classList.contains('open'))
+document.addEventListener('click',e=>{if(!button.contains(e.target))toggle(false)})
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){toggle(false);button.focus()}})
+</script>
+</body></html>

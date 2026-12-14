@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Data deletion — Cricket Live — Precise Mold Tech</title>
+<link rel="icon" href="../assets/favicon.svg">
+<link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="../pakrail/page.css">
+</head>
+<body id="top">
+<header class="wrap">
+<a class="brand" href="../index.html#top"><img src="../assets/logo.svg" width="42" height="42" alt="">Precise Mold Tech</a>
+<nav id="nav"><a href="../index.html#top">Home</a><a href="../index.html#services">Services</a><a href="../index.html#work">Work</a><a href="../index.html#about">About</a></nav>
+<a class="btn" href="../index.html#contact">Let’s talk <i data-icon="arrow-up-right"></i></a>
+<button aria-label="Toggle navigation" aria-controls="nav" aria-expanded="false"><i data-icon="menu"></i></button>
+</header>
+<main>
+<div class="intro wrap">
+<div><div class="label">Cricket Live</div><h1>Data <em>deletion.</em></h1></div>
+<img src="../assets/cricket.png" alt="" width="150" height="150">
+</div>
+<section class="doc"><div class="wrap">
+<div role="navigation" class="pages" aria-label="Cricket Live pages"><a href="index.html">Help and support</a><a href="privacy.html">Privacy policy</a><a href="data-deletion.html" aria-current="page">Data deletion</a><a href="terms.html">Terms of use</a></div>
+<div class="text">
+<p>
+        Cricket Live does not require an account. The Service stores two kinds of data: an optional
+        account (if you sign in) and device data (a push notification token and the matches,
+        teams, and players you follow) that exists whether or not you have an account. Here is how
+        to delete each.
+      </p>
+      <h2>Delete your account</h2>
+      <p>
+        If you signed in to Cricket Live, delete your account permanently from within the app:
+      </p>
+      <ol>
+        <li>Open the Cricket Live app and go to More.</li>
+        <li>Tap My Profile.</li>
+        <li>Tap Delete Account and confirm.</li>
+      </ol>
+      <p>
+        This is immediate and cannot be undone. If you don&rsquo;t have the app installed, email 
+        <a href="mailto:support@cricketlive.org">support@cricketlive.org</a> from the address on your account
+        with the subject line &ldquo;Delete my account,&rdquo; and we will delete it within 30 days
+        and confirm once it is done.
+      </p>
+      <p>
+        <strong>What&rsquo;s deleted:</strong> your sign-in credentials (email/password, or your
+        linked Google or Apple sign-in) and display name, immediately.
+      </p>
+      <p>
+        <strong>What&rsquo;s kept:</strong> your account is not linked to the device data described
+        below &mdash; your device&rsquo;s notification token, follows, and favourites. Deleting
+        your account does not delete those; follow the steps in the next section to remove them
+        too.
+      </p>
+      <h2>Delete your data</h2>
+      <p>
+        This works whether or not you have an account &mdash; it covers the data stored for your
+        device.
+      </p>
+      <p>
+        Uninstalling the Cricket Live app removes the preferences stored on your device and stops the
+        app from sending further data. Disabling notifications in your device settings stops push
+        delivery. To also delete the data already stored on our servers for your device &mdash;
+        your notification token and your follows and favourites &mdash; email 
+        <a href="mailto:support@cricketlive.org">support@cricketlive.org</a> with the subject line
+        &ldquo;Data deletion request.&rdquo;
+      </p>
+      <p>
+        Because device data isn&rsquo;t tied to a name or email address, please send your request
+        from the device or describe it so we can identify the correct record. We will delete the
+        associated data within 30 days and confirm once it is done. We don&rsquo;t currently delete
+        this data automatically, so a request is the only way to remove it before you uninstall.
+      </p>
+      <p>
+        <strong>What&rsquo;s deleted:</strong>
+      </p>
+      <ul>
+        <li>Your push notification (FCM) token and platform.</li>
+        <li>Your followed teams and players.</li>
+        <li>Your favourited matches and their alert settings.</li>
+      </ul>
+      <h2>More information</h2>
+      <p>
+        See our <a href="privacy.html">Privacy Policy</a> for details on what we collect and why.
+      </p>
+</div>
+</div></section>
+</main>
+<footer class="wrap">© 2026 Precise Mold Tech<a href="#top">Back to top ↑</a></footer>
+<script>
+const button=document.querySelector('button'),nav=document.querySelector('nav');
+function toggle(open){button.setAttribute('aria-expanded',open);nav.classList.toggle('open',open);button.firstChild.dataset.icon=open?'x':'menu'}
+button.onclick=()=>toggle(!nav.classList.contains('open'))
+document.addEventListener('click',e=>{if(!button.contains(e.target))toggle(false)})
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){toggle(false);button.focus()}})
+</script>
+</body></html>
