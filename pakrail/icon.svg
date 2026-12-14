@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- The app's logo. Colours matter for Android's single-colour icon: only white and yellow parts show there. -->
+  <defs><mask id="moon"><rect width="512" height="512" fill="#fff"/><circle cx="262" cy="83" r="47" fill="#000"/></mask></defs>
+  <rect width="512" height="512" fill="#0b3d2c"/>
+  <circle cx="246" cy="94" r="54" fill="#fff" mask="url(#moon)"/>
+  <path transform="translate(293 49) scale(.52)" d="M0 0l12 34h36l-29 21 11 34-30-21-29 21 11-34-29-21h36z" fill="#fff"/>
+  <!-- sleepers, then the rails on top of them -->
+  <g fill="#8fa39a"><path d="M152 418h208l5 11H147z"/><path d="M130 442h252l7 15H123z"/><path d="M100 470h312l10 22H90z"/></g>
+  <g fill="#f2c230"><path d="M176 418h18l-32 84h-28z"/><path d="M336 418h-18l32 84h28z"/></g>
+  <!-- locomotive front -->
+  <path d="M176 166h160q14 0 17 14l17 92v96q0 12-12 12H154q-12 0-12-12v-96l17-92q3-14 17-14z" fill="#fff"/>
+  <rect x="222" y="176" width="68" height="18" rx="9" fill="#0b3d2c"/>
+  <path d="M184 206h64v52h-76l8-46q1-6 4-6z" fill="#0b3d2c"/>
+  <path d="M328 206h-64v52h76l-8-46q-1-6-4-6z" fill="#0b3d2c"/>
+  <rect x="142" y="274" width="228" height="8" fill="#0b3d2c"/>
+  <rect x="142" y="282" width="228" height="50" fill="#f2c230"/>
+  <rect x="142" y="332" width="228" height="8" fill="#0b3d2c"/>
+  <g fill="#0b3d2c"><circle cx="182" cy="307" r="19"/><circle cx="330" cy="307" r="19"/></g>
+  <g fill="#fff"><circle cx="182" cy="307" r="12"/><circle cx="330" cy="307" r="12"/></g>
+  <rect x="236" y="350" width="40" height="30" rx="5" fill="#0b3d2c"/>
+  <path d="M158 386h196l-14 24H172z" fill="#fff"/>
+</svg>

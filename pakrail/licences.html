@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Map data and licences — Pak Rail Driver — Precise Mold Tech</title>
+<meta name="description" content="Sources, licences and the free map data download of the Pak Rail Driver app.">
+<link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="page.css">
+</head>
+<body id="top">
+<header class="wrap">
+<a class="brand" href="../index.html"><svg width="42" height="42" viewBox="0 0 42 42" fill="#ff5a26"><path d="M0 39L12 5h11L11 39zm15 0L27 5h3a12 12 0 010 24h-7l4-10h3a2 2 0 000-4l-8 24z"/></svg>Precise Mold Tech</a>
+<nav id="nav"><a href="../index.html">Home</a><a href="../index.html#services">Services</a><a href="../index.html#work">Work</a><a href="../index.html#about">About</a></nav>
+<a class="btn" href="../index.html#contact">Let’s talk <i data-icon="arrow-up-right"></i></a>
+<button aria-label="Toggle navigation" aria-controls="nav" aria-expanded="false"><i data-icon="menu"></i></button>
+</header>
+<main>
+<div class="intro wrap">
+<div><div class="label">Pak Rail Driver</div><h1>Map data and <em>licences.</em></h1><p>Where the map data and 3D models come from.</p></div>
+<img src="icon.svg" alt="" width="150" height="150">
+</div>
+<section class="doc"><div class="wrap">
+<div class="pages" role="navigation" aria-label="Pak Rail Driver pages"><a href="index.html">Help and support</a><a href="privacy.html">Privacy policy</a><a href="licences.html" aria-current="page">Map data and licences</a></div>
+<div class="text">
+<p>Pak Rail Driver is an independent fan project. It is not affiliated with or endorsed by Pakistan Railways. Timetables and caution orders are simulated.</p>
+<h2>Track, stations and places</h2>
+<p>Contains information from OpenStreetMap, © OpenStreetMap contributors, which is made available under the Open Database Licence (ODbL) 1.0.</p>
+<ul>
+<li><a href="https://www.openstreetmap.org/copyright">OpenStreetMap copyright</a></li>
+<li><a href="https://opendatacommons.org/licenses/odbl/1-0/">Open Database Licence</a></li>
+</ul>
+<h2>Buildings</h2>
+<p>Building outlines © Google Open Buildings, Microsoft and OpenStreetMap contributors, combined by VIDA, under the ODbL 1.0. Building heights: Google Open Buildings 2.5D Temporal, under CC BY 4.0. We selected, simplified and combined this data.</p>
+<ul>
+<li><a href="https://source.coop/vida/google-microsoft-osm-open-buildings">Building outlines</a></li>
+<li><a href="https://sites.research.google/gr/open-buildings/temporal/">Building heights</a></li>
+<li><a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></li>
+</ul>
+<h2>Elevation and textures</h2>
+<p>Elevation: NASA SRTM, served by OpenTopoData. Photos used for some walls and ground: Poly Haven (CC0).</p>
+<ul>
+<li><a href="https://www.opentopodata.org/">OpenTopoData</a></li>
+<li><a href="https://polyhaven.com/license">Poly Haven</a></li>
+</ul>
+<h2>Rickshaws, lorries and bus</h2>
+<p>Based on these 3D models from Sketchfab, each under CC BY 4.0. We changed them: simplified the shapes, repainted parts, added colours, and removed badges and number plates. The makers do not endorse this app.</p>
+<ul>
+<li><a href="https://sketchfab.com/3d-models/pakistani-rickshaw-0d0c90ca58cc49f2bfcd43619f9e3111">Pakistani Rickshaw by aminzafar</a></li>
+<li><a href="https://sketchfab.com/3d-models/auto-rickshaw-44776bcb34e04c1a8b9c18a70376304e">Auto Rickshaw by rSquare</a></li>
+<li><a href="https://sketchfab.com/3d-models/autorikshaw-indian-tuk-tuk-5775d012693741008acff9dad410e92d">Autorikshaw - Indian Tuk Tuk by bhagathartworks</a></li>
+<li><a href="https://sketchfab.com/3d-models/low-poly-autorickshaw-aka-tuktuk-c7c87455ad014b3f9fc8c9fb2d164a61">Low Poly Autorickshaw aka TukTuk by Nirmal.Justin</a></li>
+<li><a href="https://sketchfab.com/3d-models/low-poly-qingqi-rickshaw-for-mobile-games-99a87f79f5bb45ab83d6379d98cf9838">Low poly QINGQI Rickshaw for Mobile games by Junaid_shakoor</a></li>
+<li><a href="https://sketchfab.com/3d-models/paki-low-poly-truck-b2d83b8170344f8eb4898eccd4032737">Paki Low Poly Truck by Muhammad Ali</a></li>
+<li><a href="https://sketchfab.com/3d-models/colorful-decorated-truck-9b162c8272b847058cc48aa7c0d2b715">Colorful decorated truck by Chenzoss</a></li>
+<li><a href="https://sketchfab.com/3d-models/decorative-pakistani-bus-with-passengers-fe4451d142fd456aadf516b35dfdd433">Decorative Pakistani bus with passengers by Chenzoss</a></li>
+<li><a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></li>
+</ul>
+<h2>Get the map data</h2>
+<p>The route and building files in the app are made from the sources above. You may copy, change and share them under the ODbL 1.0, as long as you credit the sources and keep the same licence. The files are free to download from the app's website. If you cannot reach it, ask for them through the support contact on the app's store page.</p>
+<ul>
+<li><a href="pak-rail-driver-map-data.zip">Download the map data</a></li>
+</ul>
+</div>
+</div></section>
+</main>
+<footer class="wrap">© 2026 Precise Mold Tech<a href="#top">Back to top ↑</a></footer>
+<script>
+const button=document.querySelector('button'),nav=document.querySelector('nav');
+function toggle(open){button.setAttribute('aria-expanded',open);nav.classList.toggle('open',open);button.firstChild.dataset.icon=open?'x':'menu'}
+button.onclick=()=>toggle(!nav.classList.contains('open'))
+document.addEventListener('click',e=>{if(!button.contains(e.target))toggle(false)})
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){toggle(false);button.focus()}})
+</script>
+</body></html>

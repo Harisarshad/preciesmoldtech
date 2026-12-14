@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Precise Mold Tech — Software & Mobile App Studio</title>
+<meta name="description" content="Custom software, iOS and Android development, and mobile app publishing from Precise Mold Tech.">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon.png">
+<link rel="icon" type="image/svg+xml" sizes="any" href="assets/favicon.svg">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<header class="wrap">
+<a class="brand" href="#top"><img src="assets/logo.svg" width="42" height="42" alt="">Precise Mold Tech</a>
+<nav id="nav"><a href="#top">Home</a><a href="#services">Services</a><a href="#work">Work</a><a href="#about">About</a></nav>
+<a class="btn" href="#contact">Let’s talk <i data-icon="arrow-up-right"></i></a>
+<button aria-label="Toggle navigation" aria-controls="nav" aria-expanded="false"><i data-icon="menu"></i></button>
+</header>
+<main>
+<section class="hero wrap">
+<div class="copy">
+<div class="label">Software & mobile app studio</div>
+<h1>We build software<br>and <em>mobile apps.</em></h1>
+<p>We design, develop, and publish mobile apps for iOS and Android, and build custom software for businesses.</p>
+<div class="actions"><a class="btn orange" href="#work">Explore our work <i data-icon="arrow-down"></i></a><a href="#contact">Get in touch <i data-icon="arrow-up-right"></i></a></div>
+</div>
+<div class="art" aria-hidden="true">
+<div class="circle"></div><div class="orbit"></div>
+<div class="phone"></div>
+<div class="code"><i data-icon="code-xml"></i></div>
+<div class="published"><img src="assets/cricket.png" alt=""><div>Cricket Live<small>Scores &amp; alerts</small></div></div>
+
+</div>
+</section>
+<section id="services"><div class="wrap">
+<div class="label">What we do</div><h2>Our services</h2>
+<div class="grid">
+<article><i data-icon="code-xml"></i><h3>Custom software</h3><p>Web platforms, dashboards, and internal tools built around the way your team works.</p></article>
+<article><i data-icon="smartphone"></i><h3>Mobile app development</h3><p>From the first wireframe to a tested app for iPhone and Android, we handle design and engineering.</p></article>
+<article><i data-icon="rocket"></i><h3>App publishing</h3><p>We prepare store listings, manage submissions, and release updates on the App Store and Google Play.</p></article>
+</div></div></section>
+<section id="work" class="wrap"><div class="label">Portfolio</div><h2>Selected work</h2>
+<div class="projects">
+<article class="erp"><div class="preview"><i data-icon="chart-no-axes-combined"></i>PreciseERP</div>
+<h3>PreciseERP</h3><p>Businesses can track stock, issue invoices, run payroll, and manage their accounts in one web platform.</p>
+<details><summary>Explore modules</summary><ul><li>Accounting, budgeting, and banking</li><li>Sales, purchasing, and inventory</li><li>Customer relationships and projects</li><li>HR and payroll</li></ul></details></article>
+<article class="cricket"><div class="preview"><img src="assets/cricket.png" alt="">Cricket Live</div>
+<h3>Live cricket scores</h3><p>Follow matches ball by ball, open full scorecards, and get alerts for the teams you follow.</p>
+<details><summary>Preview Cricket Live</summary><img loading="lazy" src="assets/cricket-screen.png" alt="Cricket Live – Live cricket scores app preview"></details></article>
+<article class="football"><div class="preview"><img src="assets/football.png" alt="">GoalPulse</div>
+<h3>Live football scores</h3><p>Check live scores, review match events and lineups, and see where your club stands in the league.</p>
+<details><summary>Preview GoalPulse</summary><img loading="lazy" src="assets/football-screen.png" alt="GoalPulse – Live football scores app preview"></details></article>
+<article class="carjuice"><div class="preview"><img src="assets/carjuice.png" alt="">CarJuice</div>
+<h3>EV charging finder</h3><p>Find compatible chargers on the map, check station details, and plan charging stops along your route.</p>
+<details><summary>Preview CarJuice</summary><img loading="lazy" src="assets/carjuice-screen.png" alt="CarJuice – EV charging finder app preview"></details></article>
+<article class="paktrain">
+<div class="preview"><img src="assets/paktrain.svg" alt="">PakTrain Live</div>
+<div><h3>3D train simulator</h3>
+<p>Drive a train along real railway routes across Pakistan. Choose a locomotive, set the weather, and navigate bridges, tunnels, and steep climbs.</p>
+<details><summary>Explore train routes</summary>
+<ul>
+<li>Lahore Junction to Rawalpindi · 290 km</li>
+<li>Rawalpindi to Peshawar Cantt · 180 km</li>
+<li>Karachi Cantt to Kotri Junction · 167 km</li>
+<li>Sibi Junction to Quetta via Bolan Pass · 142 km</li>
+</ul></details></div>
+</article>
+</div></section>
+<section id="about"><div class="wrap split"><div><div class="label">About us</div><h2>Precise Mold Tech</h2></div><p>We build software for clients and publish our own mobile apps. That means we work on both sides of a launch, from shaping the first version to deciding what to improve after people start using it.</p></div></section>
+<section id="contact" class="wrap"><div class="label">Contact</div><h2>Let’s talk about your project.</h2><a class="btn orange" href="mailto:hello@precisemoldtech.com">hello@precisemoldtech.com <i data-icon="arrow-up-right"></i></a></section>
+</main>
+<footer class="wrap">© 2026 Precise Mold Tech<a href="#top">Back to top ↑</a></footer>
+<script>
+const button=document.querySelector('button'),nav=document.querySelector('nav');
+function toggle(open){button.setAttribute('aria-expanded',open);nav.classList.toggle('open',open);button.firstChild.dataset.icon=open?'x':'menu'}
+button.onclick=()=>toggle(!nav.classList.contains('open'))
+document.addEventListener('click',e=>{if(!button.contains(e.target))toggle(false)})
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){toggle(false);button.focus()}})
+const links=[...nav.children]
+function highlight(){let current=links.filter(a=>document.querySelector(a.hash).getBoundingClientRect().top<=100).pop();links.forEach(a=>a.classList.toggle('active',a===current))}
+window.addEventListener('scroll',highlight);highlight()
+</script>
+</body></html>
