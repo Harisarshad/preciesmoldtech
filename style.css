@@ -101,3 +101,5 @@ body{overflow-x:clip}
 .doc .text>:first-child{margin-top:0}
 .doc .text h3{font-size:20px;line-height:1.35}
 @media(max-width:520px){.intro.wrap{align-items:flex-start;gap:10px}.intro.wrap img{width:58px;height:58px}.intro.wrap h1{font-size:34px}}
+details img.wide{width:100%;height:auto;border-radius:14px;margin-bottom:16px}
+a.preview:hover{color:white;filter:brightness(1.08)}
