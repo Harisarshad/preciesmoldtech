@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy policy — Green Bus — Precise Mold Tech</title>
+<meta name="description" content="What the Green Bus app stores, how it uses your location for nearby stops, what Google AdMob and Firebase receive, and your choices.">
+<link rel="canonical" href="https://precisemoldtech.com/greenbus/privacy.html">
+<link rel="icon" href="../assets/favicon.svg">
+<link rel="apple-touch-icon" href="app-icon.png">
+<link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="page.css">
+</head>
+<body id="top">
+<header class="wrap">
+<a class="brand" href="../index.html#top"><img src="../assets/logo.svg" width="42" height="42" alt="">Precise Mold Tech</a>
+<nav id="nav"><a href="../index.html#top">Home</a><a href="../index.html#services">Services</a><a href="../index.html#work">Work</a><a href="../index.html#about">About</a></nav>
+<a class="btn" href="../index.html#contact">Let’s talk <i data-icon="arrow-up-right"></i></a>
+<button aria-label="Toggle navigation" aria-controls="nav" aria-expanded="false"><i data-icon="menu"></i></button>
+</header>
+<main>
+<div class="intro wrap">
+<div><div class="label">Green Bus</div><h1>Privacy <em>policy.</em></h1><p>Last updated: 22 December 2026</p></div>
+<img src="app-icon.png" alt="" width="150" height="150">
+</div>
+<section class="doc"><div class="wrap">
+<div class="pages" role="navigation" aria-label="Green Bus pages"><a href="index.html">About the app</a><a href="support.html">Help and support</a><a href="privacy.html" aria-current="page">Privacy policy</a></div>
+<div class="text">
+<p>This policy covers the Green Bus app for Android and iOS, published by Precise Mold Tech.</p>
+<p><strong>Green Bus has no account, and we do not collect or sell your personal information ourselves.</strong> The app uses your location to show nearby stops, and shows ads from Google AdMob. Some information is received by Google and other providers to do that.</p>
+<h2>Your location</h2>
+<p>If you allow it, Green Bus uses your device’s location to find and show the bus stops closest to you. The app only uses your location while you are using it. Granting location is optional — the rest of the app works without it, and you can browse any city by choosing it by hand. Your coordinates are used to work out the nearest stops; we do not use your location to track you, and we do not keep it in a form that identifies you. You can turn location off at any time in your phone’s settings.</p>
+<h2>What stays on your phone</h2>
+<p>The app saves your settings and the stops, systems and routes you save, and it caches bus routes, stops, timetables and fares so the app is faster and works offline. This stays on your phone and is not sent to us. It is removed when you uninstall the app or clear its storage. If you back up your phone with Google or Apple, the backup may include it.</p>
+<h2>What the app sends to our servers</h2>
+<p>To show routes, stops, timetables and fares, the app requests them from our servers over the internet. When you search intercity buses or plan a route, the cities and stops you choose are sent so we can return results. We do not link these requests to your identity, and we do not ask for your name, email address or phone number.</p>
+<h2>Advertising</h2>
+<p>Ads come from Google AdMob. To show and measure ads and to prevent fraud, Google may receive:</p>
+<ul>
+<li>your IP address, which can show roughly where you are</li>
+<li>your phone’s advertising ID and similar identifiers</li>
+<li>information about your phone and how the app and its ads perform</li>
+<li>which ads you see or tap</li>
+</ul>
+<p>Google uses this information under its own privacy policy.</p>
+<ul>
+<li><a href="https://policies.google.com/technologies/partner-sites">How Google uses information from apps that use its services</a></li>
+<li><a href="https://policies.google.com/privacy">Google privacy policy</a></li>
+</ul>
+<h2>Your choices about ads</h2>
+<p>Where the law asks for it, such as in Europe and the United Kingdom, Google asks for your choice before the first ad. On Android, you can reset or delete the advertising ID in the phone’s settings. On iPhone, the app does not ask for permission to track you across other companies’ apps and websites.</p>
+<h2>Diagnostics and other Google services</h2>
+<p>The app uses Google Firebase for crash reports (Crashlytics), basic analytics, push notifications (Cloud Messaging) and abuse protection (App Check). These may receive your IP address, device and app identifiers, crash information and general usage data. They are used to keep the app working and to understand how it is used, not to identify you. See <a href="https://firebase.google.com/support/privacy">Firebase privacy and security</a>.</p>
+<h2>Permissions</h2>
+<p>The app uses the internet to load routes, stops, timetables, fares and ads, and uses location, if you allow it, to show nearby stops. It does not ask for your contacts, camera, microphone or photos. Links in the app open in your web browser, and those websites have their own privacy policies.</p>
+<h2>Google Play and the App Store</h2>
+<p>Google and Apple handle the download of the app under their own privacy policies. They may show us general figures, such as the number of installs, and crash reports from people who agreed to share them. These do not tell us who you are.</p>
+<h2>Children</h2>
+<p>The app is meant for people aged 13 and over.</p>
+<h2>If you write to us</h2>
+<p>When you send us an email, we receive your address and what you write. We use it only to answer you. You can ask us to delete your messages at any time.</p>
+<h2>Changes</h2>
+<p>If the app starts to handle information differently, we will change this page and the date at the top before that version is released.</p>
+<h2>Contact</h2>
+<p>Precise Mold Tech, <a href="mailto:hello@precisemoldtech.com">hello@precisemoldtech.com</a></p>
+</div>
+</div></section>
+</main>
+<footer class="wrap">© 2026 Precise Mold Tech<a href="#top">Back to top ↑</a></footer>
+<script>
+const button=document.querySelector('button'),nav=document.querySelector('nav');
+function toggle(open){button.setAttribute('aria-expanded',open);nav.classList.toggle('open',open);button.firstChild.dataset.icon=open?'x':'menu'}
+button.onclick=()=>toggle(!nav.classList.contains('open'))
+document.addEventListener('click',e=>{if(!button.contains(e.target))toggle(false)})
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){toggle(false);button.focus()}})
+</script>
+</body></html>

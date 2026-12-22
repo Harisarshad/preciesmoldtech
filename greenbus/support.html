@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Help and support — Green Bus — Precise Mold Tech</title>
+<meta name="description" content="Answers to common questions about the Green Bus app, and how to contact us.">
+<link rel="canonical" href="https://precisemoldtech.com/greenbus/support.html">
+<link rel="icon" href="../assets/favicon.svg">
+<link rel="apple-touch-icon" href="app-icon.png">
+<link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="page.css">
+</head>
+<body id="top">
+<header class="wrap">
+<a class="brand" href="../index.html#top"><img src="../assets/logo.svg" width="42" height="42" alt="">Precise Mold Tech</a>
+<nav id="nav"><a href="../index.html#top">Home</a><a href="../index.html#services">Services</a><a href="../index.html#work">Work</a><a href="../index.html#about">About</a></nav>
+<a class="btn" href="../index.html#contact">Let’s talk <i data-icon="arrow-up-right"></i></a>
+<button aria-label="Toggle navigation" aria-controls="nav" aria-expanded="false"><i data-icon="menu"></i></button>
+</header>
+<main>
+<div class="intro wrap">
+<div><div class="label">Green Bus</div><h1>Help and <em>support.</em></h1><p>Answers to common questions about the app.</p></div>
+<img src="app-icon.png" alt="" width="150" height="150">
+</div>
+<section class="doc"><div class="wrap">
+<div class="pages" role="navigation" aria-label="Green Bus pages"><a href="index.html">About the app</a><a href="support.html" aria-current="page">Help and support</a><a href="privacy.html">Privacy policy</a></div>
+<div class="text">
+<p>Green Bus helps you find city buses across Punjab and intercity buses across Pakistan. The answers to common questions are below. If yours is missing, write to <a href="mailto:hello@precisemoldtech.com">hello@precisemoldtech.com</a>.</p>
+<h2>No bus stops show near me</h2>
+<p>Green Bus needs your location to show the stops closest to you. Allow location for the app in your phone’s settings, make sure location is turned on, and open the app again. You can still browse any city by choosing it by hand, without location.</p>
+<h2>A route, time or fare looks wrong</h2>
+<p>Routes, timetables and fares are provided for information and can change. Please confirm with the bus operator before you travel. If something is clearly wrong, tell us the city, the route and what you expected, and we will check it.</p>
+<h2>Intercity search returns nothing</h2>
+<p>Check that you have chosen both a from city and a to city, and that you have an internet connection. Not every pair of cities has a direct bus; try a larger nearby city.</p>
+<h2>My saved places disappeared</h2>
+<p>Saved stops and routes are kept only on your phone. There is no account, so they cannot be restored after you uninstall the app or clear its storage, unless your phone’s own Google or Apple backup included them.</p>
+<h2>The map or routes do not load</h2>
+<p>The app needs the internet to load stops, routes, timetables and the map. Check your connection, then pull to refresh or reopen the screen. On a slow connection the first load can take a few seconds.</p>
+<h2>Which cities are covered?</h2>
+<p>Green Bus covers city bus networks in Punjab and intercity bus routes across Pakistan. We add and update coverage over time, so check back as the app grows.</p>
+<h2>Report a problem</h2>
+<p>Write to <a href="mailto:hello@precisemoldtech.com">hello@precisemoldtech.com</a> and tell us your phone model, its Android or iOS version, the city or route, and what happened. A screenshot helps.</p>
+</div>
+</div></section>
+</main>
+<footer class="wrap">© 2026 Precise Mold Tech<a href="#top">Back to top ↑</a></footer>
+<script>
+const button=document.querySelector('button'),nav=document.querySelector('nav');
+function toggle(open){button.setAttribute('aria-expanded',open);nav.classList.toggle('open',open);button.firstChild.dataset.icon=open?'x':'menu'}
+button.onclick=()=>toggle(!nav.classList.contains('open'))
+document.addEventListener('click',e=>{if(!button.contains(e.target))toggle(false)})
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){toggle(false);button.focus()}})
+</script>
+</body></html>

@@ -53,7 +53,7 @@ article p{font-size:16px}
 .projects{align-items:start;row-gap:46px}
 .preview{font-size:clamp(26px,3.2vw,44px);letter-spacing:-.045em;background:radial-gradient(ellipse at top left,#ffffff23,transparent 75%),var(--tone)}
 .preview img{width:17%;border-radius:23%;box-shadow:0 10px 28px #0002}
-.erp{--tone:#3732a3}.cricket{--tone:#152546}.football{--tone:#074740}.carjuice{--tone:#184775}
+.erp{--tone:#3732a3}.cricket{--tone:#152546}.football{--tone:#074740}.carjuice{--tone:#184775}.greenbus{--tone:#13703c}
 details{margin-top:16px}
 summary{cursor:pointer;color:#b73a11;font-weight:800}
 details img{display:block;margin:20px auto 0;width:min(82%,300px);border-radius:18px}
