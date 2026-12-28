@@ -15,6 +15,8 @@
 .text li{margin-bottom:6px}
 .text a{display:inline;color:#b73a11;text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
 .text a:hover{color:var(--orange)}
+.video{position:relative;aspect-ratio:16/9;margin:16px 0 12px;border-radius:14px;overflow:hidden;background:#13402c}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 @media(max-width:800px){
 .intro{padding:24px 0 40px;gap:20px}.intro img{width:84px;height:84px}.intro h1{margin:16px 0 12px}.intro p{font-size:16px}
 .doc .wrap{display:block}.pages{position:static;display:flex;flex-wrap:wrap;gap:8px;margin-bottom:34px;font-size:14px}
