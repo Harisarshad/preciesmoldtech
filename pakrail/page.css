@@ -22,6 +22,16 @@
 .doc .wrap{display:block}.pages{position:static;display:flex;flex-wrap:wrap;gap:8px;margin-bottom:34px;font-size:14px}
 .pages a{padding:10px 14px;border:1px solid #e9e6e2}.pages a[aria-current]{border-color:#fff0e8}
 .text h2{font-size:23px;margin:36px 0 10px}.text p,.text li{font-size:16px}}
+/* Urdu on the help page. Nastaliq where the device has it: it needs tall lines, and letter-spacing would break the joined letters */
+.ur-link,.ur{font-family:Manrope,"Noto Nastaliq Urdu","Jameel Noori Nastaleeq","Urdu Typesetting",sans-serif;letter-spacing:0}
+.ur-link{margin-top:20px;padding:4px 20px 10px;border-radius:30px;background:#fff0e8;color:#b73a11;font-size:16px;font-weight:500;line-height:2}
+.ur-link:hover{background:#ffe2d3;color:#b73a11}
+.ur{margin-top:64px;padding-top:36px;border-top:1px solid #edeae6;scroll-margin-top:20px}
+.ur-label{color:#cd4217;font-size:20px;font-weight:700;line-height:2;margin-bottom:6px}
+.ur h2{font-size:25px;letter-spacing:0;line-height:2;margin:34px 0 4px}
+.ur p{font-size:19px;line-height:2.3}
+@media(max-width:800px){
+.ur{margin-top:48px;padding-top:28px}.ur h2{font-size:22px;margin:26px 0 2px}.ur p{font-size:18px}}
 /* Game page (train-simulator.html) */
 .game-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:56px;align-items:center;padding:36px 0 72px}
 .game-hero h1{font-size:clamp(38px,4.6vw,64px);margin:22px 0 18px}
